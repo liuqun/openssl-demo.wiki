@@ -10,7 +10,7 @@
 ```
 D:\
 cd openssl-sm4-demo
-cmake .
+cmake-gui .
 
 -- Building for: Visual Studio 11 2012
 -- The C compiler identification is MSVC 17.0.51106.1
