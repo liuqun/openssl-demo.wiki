@@ -3,9 +3,11 @@
 |操作系统|Windows XP/Vista/7/8/10|
 |编译器|Visual Studio 2012/2015|
 
-1. 安装cmake 3.11
-  - 64位安装包下载地址 https://cmake.org/files/v3.11/cmake-3.11.0-win64-x64.msi
-  - 32位安装包下载地址 https://cmake.org/files/v3.11/cmake-3.11.0-win32-x86.msi
+1. 安装cmake 3.11 和 Win32OpenSSL
+  - cmake 3.11 64位安装包下载地址 https://cmake.org/files/v3.11/cmake-3.11.0-win64-x64.msi
+  - cmake 3.11 32位安装包下载地址 https://cmake.org/files/v3.11/cmake-3.11.0-win32-x86.msi
+  - OpenSSL 1.1.0h 64位安装包下载地址http://slproweb.com/download/Win64OpenSSL-1_1_0h.exe
+  - OpenSSL 1.1.0h 32位安装包下载地址 http://slproweb.com/download/Win32OpenSSL-1_1_0h.exe 
 2. 进入命令提示符窗口, 运行cmake
 ```
 D:\
